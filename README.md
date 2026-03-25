@@ -77,26 +77,6 @@ N new particles are drawn **with replacement**, proportional to the current weig
 
 ---
 
-## Deploy to GitHub Pages
-
-1. Fork or clone this repository.
-2. Go to **Settings → Pages → Source: Deploy from a branch → main / root**.
-3. GitHub will publish the site at `https://<your-username>.github.io/<repo-name>`.
-
-The entire application is a single self-contained `index.html` (Chart.js loaded from CDN). No build tools, no Node.js, no Python.
-
----
-
-## Files
-
-```
-index.html   — the complete interactive dashboard (open this)
-README.md    — this file
-LICENSE      — MIT
-```
-
----
-
 ## Built With
 
 - [Chart.js 4.4](https://www.chartjs.org/) — RMSE time-series plot
@@ -108,7 +88,7 @@ LICENSE      — MIT
 ## Author
 
 **Bulent Soykan** · [soykanb@gmail.com](mailto:soykanb@gmail.com)
-University of Leeds — Agent-Based Modelling & Data Assimilation
+Agent-Based Modeling & Data Assimilation
 
 ---
 
